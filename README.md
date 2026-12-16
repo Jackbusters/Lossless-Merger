@@ -20,6 +20,7 @@ This script was designed for Windows (Running WSL), Linux, and MacOS, but has on
 4) If on Linux or MacOS, execute `chmod +x run.bash` to give the script execute permissions, then run `./run.bash`. 
 5) When the script finishes, the final file will appear in the output folder as "merged.mkv"
 
-## Tip
+## Tips
 - You can use tools like MediaInfo to easily ensure that all data was retained.
-- BluRay and BluRay UHD discs typically have their chapter names as "Chapter 1, Chapter 2, ... ". The merged chapter names will be the same. The chapter names can be changed directly with a free tool called [Drax](https://www.videohelp.com/software/Drax). If you use Handbrake for encoding, you can also simply set the names before encoding. 
+- BluRay and BluRay UHD discs typically have their chapter names as "Chapter 1, Chapter 2, ... ". The merged chapter names will be the same. The chapter names can be changed directly with a free tool called [Drax](https://www.videohelp.com/software/Drax). If you use Handbrake for encoding, you can also simply set the names before encoding.
+- Feel free to do anything with this small program. I made it just for a few use cases I had and decided to make it public.
