@@ -10,7 +10,7 @@ It is reccommended you use MKV source files to ensure maximum data retention.
 This script was designed for Windows (Running WSL), Linux, and MacOS, but has only been tested on WSL. Let me know in an issue if you use this script on native Linux or MacOS and it doesn't work.
 
 ## Pre-Requisites
-1) If on Windows, [install WSL](https://learn.microsoft.com/en-us/windows/wsl/install).
+1) If on Windows, install [WSL](https://learn.microsoft.com/en-us/windows/wsl/install).
 2) Install [FFMpeg](https://ffmpeg.org/download.html) and make sure it is added to your path so it can be referenced directly via `ffmpeg`.
 
 ## Usage
