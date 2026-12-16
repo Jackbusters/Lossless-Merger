@@ -1,5 +1,5 @@
-# Lossless Merger Script
-A script using FFMpeg to losslessly merge multiple video files into one. This is particularly useful when ripped movies come in multiple parts, or have a large amount of staggered videos, and you want them as a continuous video file quickly. 
+# Lossless Merger
+A program using FFMpeg to losslessly merge multiple video files into one. This is particularly useful when ripped movies come in multiple parts, or have a large amount of staggered videos, and you want them as a continuous video file quickly. 
 It is reccommended you use MKV source files to ensure maximum data retention.
 - Retains & Merges Video Tracks
 - Retains & Merges Audio Tracks 
