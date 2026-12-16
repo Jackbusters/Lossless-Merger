@@ -14,11 +14,12 @@ This script was designed for Windows (Running WSL), Linux, and MacOS, but has on
 2) Install [FFMpeg](https://ffmpeg.org/download.html) and make sure it is added to your path so it can be referenced directly via `ffmpeg`.
 
 ## Usage
-1) Delete the files called DELETE_THIS_DOCUMENT.txt in /chapters_info/, /input/, and /output/.
-2) Place video file parts in the input folder. Name them in alphabetical order (I.e PT1.mkv, PT2.mkv, PT3.mkv, etc).
-3) If on Windows, run windows-run.bat.
-4) If on Linux or MacOS, execute `chmod +x run.bash` to give the script execute permissions, then run `./run.bash`. 
-5) When the script finishes, the final file will appear in the output folder as "merged.mkv"
+1) Download or clone the entire repo and put it anywhere on your computer.
+2) Delete the files called DELETE_THIS_DOCUMENT.txt in /chapters_info/, /input/, and /output/.
+3) Place video file parts in the input folder. Name them in alphabetical order (I.e PT1.mkv, PT2.mkv, PT3.mkv, etc).
+4) If on Windows, run windows-run.bat.
+5) If on Linux or MacOS, execute `chmod +x run.bash` to give the script execute permissions, then run `./run.bash`. 
+6) When the script finishes, the final file will appear in the output folder as "merged.mkv"
 
 ## Tips
 - You can use tools like MediaInfo to easily ensure that all data was retained.
